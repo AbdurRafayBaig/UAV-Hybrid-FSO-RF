@@ -1,0 +1,15 @@
+﻿# Copyrighted paper (Elsevier) - not redistributable
+*.pdf
+# Reference repo, cloned locally only (credited in README)
+third_party/
+# MATLAB / OS junk
+*.asv
+*.mex*
+slprj/
+.DS_Store
+Thumbs.db
+
+# Local AI-assistant notes
+CLAUDE.md
+CLAUDE_CODE_BRIEF.md
+.claude/
